@@ -69,8 +69,8 @@ echo [5/5] 检查远程仓库...
 git remote get-url origin >nul 2>&1
 if errorlevel 1 (
     echo [提示] 添加远程仓库...
-    git remote add origin https://github.com/%GITHUB_USERNAME%/zuma-cron-bridge.git
-    echo [完成] 远程仓库已添加: https://github.com/%GITHUB_USERNAME%/zuma-cron-bridge
+    git remote add origin https://github.com/%GITHUB_USERNAME%/zumaautomation.git
+    echo [完成] 远程仓库已添加: https://github.com/%GITHUB_USERNAME%/zumaautomation
 ) else (
     echo [完成] 远程仓库已存在
 )
@@ -92,7 +92,7 @@ if errorlevel 1 (
     echo.
     echo [解决步骤]
     echo 1. 访问 https://github.com/new 创建仓库
-    echo 2. 仓库名称: zuma-cron-bridge
+    echo 2. 仓库名称: zumaautomation
     echo 3. 重新运行此脚本
     echo.
     echo 或者使用 Personal Access Token:
@@ -108,6 +108,6 @@ echo.
 echo ==========================================
 echo    上传成功！
 echo ==========================================
-echo 仓库地址: https://github.com/%GITHUB_USERNAME%/zuma-cron-bridge
+echo 仓库地址: https://github.com/%GITHUB_USERNAME%/zumaautomation
 echo.
 pause
