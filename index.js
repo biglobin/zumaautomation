@@ -49,7 +49,7 @@ const logger = winston.createLogger({
         winston.format.splat(),
         winston.format.json()
     ),
-    defaultMeta: { service: 'zuma-cron-bridge' },
+    defaultMeta: { service: 'zumaautomation' },
     transports: [
         transport,
         new winston.transports.Console({

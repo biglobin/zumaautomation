@@ -12,7 +12,7 @@
 
 2. **创建 GitHub 仓库**
    - 访问 https://github.com/new
-   - 仓库名称：`zuma-cron-bridge`
+   - 仓库名称：`zumaautomation`
    - 不要勾选 "Initialize this repository with a README"
    - 点击 Create repository
 
@@ -88,7 +88,7 @@ git add .
 git commit -m "Initial commit"
 
 # 添加远程仓库
-git remote add origin https://github.com/用户名/zuma-cron-bridge.git
+git remote add origin https://github.com/用户名/zumaautomation.git
 
 # 推送
 git branch -M main
@@ -122,7 +122,7 @@ git push -u origin main
 
 **解决：** 仓库不存在
 1. 访问 https://github.com/new
-2. 创建名为 `zuma-cron-bridge` 的仓库
+2. 创建名为 `zumaautomation` 的仓库
 3. 重新运行上传脚本
 
 ### 问题 4：错误 "remote origin already exists"
@@ -146,7 +146,7 @@ git remote add origin https://github.com/用户名/仓库名.git
 上传完成后，访问以下地址查看：
 
 ```
-https://github.com/你的用户名/zuma-cron-bridge
+https://github.com/你的用户名/zumaautomation
 ```
 
 你应该能看到所有文件：

@@ -188,7 +188,7 @@ npm run pm2:start
 pm2 status
 
 # 查看日志
-pm2 logs zuma-cron-bridge
+pm2 logs zumaautomation
 
 # 重启服务
 npm run pm2:restart

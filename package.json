@@ -1,5 +1,5 @@
 {
-  "name": "zuma-cron-bridge",
+  "name": "zumaautomation",
   "version": "2.0.0",
   "description": "OpenClaw Skill Bridge for Zuma Robot Cron Task Management",
   "main": "index.js",

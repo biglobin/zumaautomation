@@ -183,7 +183,7 @@ npm run pm2:start
 pm2 status
 
 # 查看日志
-pm2 logs zuma-cron-bridge
+pm2 logs zumaautomation
 ```
 
 **启动成功的标志：**
@@ -306,9 +306,9 @@ pm2 startup
 
 # 常用命令
 pm2 status                    # 查看状态
-pm2 logs zuma-cron-bridge     # 查看日志
-pm2 restart zuma-cron-bridge  # 重启服务
-pm2 stop zuma-cron-bridge     # 停止服务
+pm2 logs zumaautomation     # 查看日志
+pm2 restart zumaautomation  # 重启服务
+pm2 stop zumaautomation     # 停止服务
 ```
 
 ### 使用 Windows 服务部署
@@ -344,8 +344,8 @@ CMD ["node", "index.js"]
 
 构建并运行：
 ```bash
-docker build -t zuma-cron-bridge .
-docker run -d -p 3000:3000 --env-file .env --name zuma-bridge zuma-cron-bridge
+docker build -t zumaautomation .
+docker run -d -p 3000:3000 --env-file .env --name zuma-bridge zumaautomation
 ```
 
 ---
@@ -481,7 +481,7 @@ A:
 tail -f logs/app-$(date +%Y-%m-%d).log
 
 # 使用 PM2
-pm2 logs zuma-cron-bridge
+pm2 logs zumaautomation
 
 # 搜索特定内容
 grep "error" logs/app-*.log
@@ -493,7 +493,7 @@ A: 修改 `.env` 文件后，需要重启服务：
 ```bash
 npm run pm2:restart
 # 或
-pm2 restart zuma-cron-bridge
+pm2 restart zumaautomation
 ```
 
 ---
