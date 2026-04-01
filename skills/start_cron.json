@@ -1,0 +1,46 @@
+{
+  "name": "start_cron",
+  "description": "启动定时任务",
+  "endpoint": "/skill/start_cron",
+  "method": "POST",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "cron_id": {
+        "type": "string",
+        "description": "任务唯一标识符，例如: cron-xiaohongshu-post"
+      },
+      "name": {
+        "type": "string",
+        "description": "任务名称，例如: 小红书发图文"
+      },
+      "pattern": {
+        "type": "string",
+        "description": "Cron表达式，例如: */40 */10 * * * * *"
+      },
+      "relatedappid": {
+        "type": "string",
+        "description": "关联应用ID，例如: route-x-4"
+      }
+    },
+    "required": ["cron_id", "name", "pattern"]
+  },
+  "response": {
+    "success": {
+      "type": "boolean",
+      "description": "操作是否成功"
+    },
+    "data": {
+      "type": "object",
+      "description": "响应数据"
+    },
+    "message": {
+      "type": "string",
+      "description": "提示信息"
+    },
+    "error": {
+      "type": "string",
+      "description": "错误信息"
+    }
+  }
+}

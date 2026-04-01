@@ -1,0 +1,14 @@
+{
+  "name": "organize_files",
+  "description": "按类型整理文件",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": ["image", "video", "document"]
+      }
+    },
+    "required": ["type"]
+  }
+}

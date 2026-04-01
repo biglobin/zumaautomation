@@ -1,0 +1,20 @@
+{
+  "name": "preview_cron",
+  "description": "预览定时任务的执行时间",
+  "endpoint": "/skill/preview_cron",
+  "method": "POST",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "cron_id": {
+        "type": "string",
+        "description": "任务唯一标识符"
+      },
+      "pattern": {
+        "type": "string",
+        "description": "Cron表达式"
+      }
+    },
+    "required": ["cron_id", "pattern"]
+  }
+}

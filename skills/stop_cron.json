@@ -1,0 +1,24 @@
+{
+  "name": "stop_cron",
+  "description": "停止定时任务",
+  "endpoint": "/skill/stop_cron",
+  "method": "POST",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "cron_id": {
+        "type": "string",
+        "description": "任务唯一标识符"
+      },
+      "name": {
+        "type": "string",
+        "description": "任务名称（可选）"
+      },
+      "pattern": {
+        "type": "string",
+        "description": "Cron表达式（可选）"
+      }
+    },
+    "required": ["cron_id"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "get_cron_status",
+  "description": "获取所有定时任务的运行状态",
+  "endpoint": "/skill/get_cron_status",
+  "method": "POST",
+  "parameters": {
+    "type": "object",
+    "properties": {}
+  }
+}

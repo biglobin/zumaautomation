@@ -1,0 +1,10 @@
+{
+  "name": "list_crons",
+  "description": "获取定时任务列表",
+  "endpoint": "/skill/list_crons",
+  "method": "POST",
+  "parameters": {
+    "type": "object",
+    "properties": {}
+  }
+}

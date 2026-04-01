@@ -1,0 +1,14 @@
+{
+  "name": "clean_desktop",
+  "description": "清理Windows桌面文件",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "mode": {
+        "type": "string",
+        "enum": ["auto", "by_type"]
+      }
+    },
+    "required": ["mode"]
+  }
+}
